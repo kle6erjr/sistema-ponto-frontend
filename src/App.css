@@ -1,0 +1,227 @@
+body {
+  margin: 0;
+  font-family: 'Consolas', monospace;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #00ffcc;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.terminal {
+  background: #111;
+  padding: 50px;
+  border-radius: 20px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  border: 1px solid #00ffcc;
+}
+
+.logo {
+  width: 220px;
+  margin-bottom: 25px;
+}
+
+.clock {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.date {
+  font-size: 1rem;
+  margin-top: 5px;
+  color: #00ffaa;
+  letter-spacing: 1px;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  background: #1b1b1b;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #00ffcc;
+}
+
+.input-wrapper svg {
+  margin-right: 10px;
+}
+
+.input {
+  background: transparent;
+  border: none;
+  color: #00ffcc;
+  width: 100%;
+  font-size: 16px;
+  outline: none;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.btn {
+  flex: 1;
+  margin: 5px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.green {
+  background-color: #00cc66;
+  color: black;
+}
+
+.green:hover {
+  transform: scale(1.05);
+}
+
+.red {
+  background-color: #ff4444;
+  color: white;
+}
+
+.red:hover {
+  transform: scale(1.05);
+}
+
+.history {
+  margin-top: 25px;
+  text-align: left;
+  font-size: 14px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.success-animation {
+  margin-top: 20px;
+  animation: pop 0.4s ease-in-out;
+}
+
+.success-animation p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.6); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* =========================================== */
+/* NOVAS CLASSES PARA INTEGRAÇÃO COM BACKEND  */
+/* =========================================== */
+
+/* Login form */
+.login-form {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.login-form .input-wrapper {
+  margin-bottom: 15px;
+}
+
+/* Próximo registro info */
+.proximo-info {
+  background: #1e1e1e;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #00ffcc;
+}
+
+.proximo-info p {
+  margin: 0;
+  color: #00ffcc;
+}
+
+/* Grid de botões para 4 batidas */
+.buttons-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Estados dos botões */
+.btn-green-active {
+  background-color: #00cc66;
+  color: #000;
+}
+
+.btn-green-active:hover {
+  transform: scale(1.05);
+  background-color: #00dd77;
+}
+
+.btn-gray {
+  background-color: #333;
+  color: #888;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-gray:hover {
+  transform: none;
+  background-color: #333;
+}
+
+.btn-disabled {
+  background-color: #2a2a2a;
+  color: #555;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.btn-disabled:hover {
+  transform: none;
+}
+
+/* Botão de logout */
+.logout-btn {
+  background-color: #ff4444;
+  color: white;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.logout-btn:hover {
+  background-color: #dd3333;
+  transform: scale(1.02);
+}
+
+/* Mensagem de erro */
+.erro-mensagem {
+  color: #ff6666;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Mensagem de jornada completa */
+.jornada-completa {
+  color: #00ffcc;
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
